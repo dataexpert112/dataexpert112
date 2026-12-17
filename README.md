@@ -7,7 +7,7 @@
 
 **Building scalable, reliable, and analytics-ready data platforms.**
 
-📍 Fremont, California, USA
+📍 San Jose, California, USA
 
 [![Email](https://img.shields.io/badge/Email-dataexpert112%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dataexpert112@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-dataexpert112-181717?style=for-the-badge&logo=github)](https://github.com/dataexpert112)
