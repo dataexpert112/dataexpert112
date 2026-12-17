@@ -19,6 +19,10 @@
 
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dataexpert112&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views" />
+</p>
+
 ## 👩‍💻 About Me
 
 I'm a **Senior Data Engineer with 8+ years of experience** designing, developing, and optimizing enterprise-scale data engineering solutions.
