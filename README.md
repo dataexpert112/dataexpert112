@@ -72,29 +72,6 @@ I enjoy transforming complex data requirements into scalable engineering solutio
 
 ---
 
-## 🚀 Featured Engineering Projects
-
-A collection of enterprise-oriented data engineering projects demonstrating modern data platform concepts and implementation.
-
-### 01 — Enterprise Data Lakehouse
-Modern lakehouse architecture focused on scalable ingestion, medallion-based data organization, transformations, and governed analytical datasets.
-
-### 02 — Real-Time Data Streaming Platform
-A streaming data engineering project focused on event-driven ingestion, stream processing, and reliable data delivery.
-
-[View Repository →](https://github.com/dataexpert112/Real-Time-Data-Streaming-Platform)
-
-### 03 — Enterprise ETL/ELT Orchestration
-An automated data integration project focused on workflow orchestration, scheduling, dependencies, incremental processing, and pipeline reliability.
-
-### 04 — Enterprise Data Warehouse & Dimensional Modeling
-A data warehousing project focused on dimensional modeling, analytical structures, transformation logic, and reporting-ready datasets.
-
-### 05 — AWS Cloud Data Engineering & CI/CD Platform
-A cloud data engineering project focused on AWS-based data workflows, automation, deployment practices, and CI/CD concepts.
-
----
-
 ## 💼 Professional Experience
 
 | Role | Organization | Period |
