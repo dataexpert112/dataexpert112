@@ -1,127 +1,109 @@
 
 <div align="center">
 
-# Hi, I'm Nimra Malik 👋
+# Nimra Malik
+### Senior Data Engineer
 
-### Senior Data Engineer | Cloud Data Platforms | Data Architecture | ETL/ELT Engineering
+**Building Scalable Data Platforms | Cloud Engineering | Data Architecture**
 
-**Building scalable, reliable, and analytics-ready data platforms.**
-
-📍 San Jose, California, USA
-
-[![Email](https://img.shields.io/badge/Email-dataexpert112%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dataexpert112@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-dataexpert112-181717?style=for-the-badge&logo=github)](https://github.com/dataexpert112)
+<p>
+  <a href="mailto:dataexpert112@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/dataexpert112">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👩‍💻 About Me
 
-Senior Data Engineer with **8+ years of experience** designing, developing, and optimizing enterprise-scale data engineering solutions, cloud data platforms, and ETL/ELT pipelines.
+I'm a **Senior Data Engineer with 8+ years of experience** designing, developing, and optimizing enterprise-scale data engineering solutions.
 
-Experienced in building end-to-end data architectures, enterprise data warehouses, and modern lakehouse solutions across **AWS, Microsoft Azure, and Google Cloud Platform (GCP)**.
+My work focuses on building reliable data pipelines, cloud-based data platforms, enterprise data warehouses, and modern lakehouse architectures.
 
-My technical expertise includes:
+I enjoy transforming complex data requirements into scalable engineering solutions through automation, distributed processing, and efficient data architecture.
 
-- Designing and developing scalable ETL/ELT pipelines.
-- Building cloud data warehouses and modern lakehouse architectures.
-- Implementing batch, micro-batch, and event-driven processing.
-- Developing incremental data pipelines and Change Data Capture (CDC) workflows.
-- Optimizing SQL queries and distributed data processing.
-- Implementing data quality, governance, metadata management, and monitoring.
-- Building secure, maintainable, and analytics-ready data platforms.
+- Designing end-to-end ETL/ELT data platforms
+- Building batch, micro-batch, and event-driven pipelines
+- Developing cloud data warehouse and lakehouse solutions
+- Implementing incremental processing and CDC workflows
+- Improving data quality, governance, and pipeline reliability
+- Optimizing SQL queries and distributed data processing
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Technical Expertise
 
-**Programming & Data Development**
+**Programming & Data Processing**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-**Big Data & Processing**
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=flat&logo=apachespark&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
 
 **Cloud Platforms**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-**Data Architecture & Engineering**
+**Big Data & Lakehouse**
 
-- ETL/ELT Development
-- Data Ingestion & Integration
-- Batch & Incremental Processing
-- Change Data Capture (CDC)
-- Data Orchestration & Workflow Scheduling
-- Enterprise Data Warehousing
-- Lakehouse & Medallion Architecture
-- Dimensional Data Modeling
-- Delta Lake
-- API & Relational Database Integration
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=flat-square&logo=databricks&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
 **Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 
-**Data Quality, Governance & Operations**
+**Engineering Practices**
 
-- Data Profiling & Validation
-- Source-to-Target Reconciliation
-- Schema Validation & Duplicate Detection
-- Data Lineage & Metadata Management
-- Role-Based Access Control (RBAC)
-- Pipeline Monitoring & Error Handling
-- Root-Cause Analysis & Production Support
-- Query Optimization, Indexing & Partitioning
+`ETL / ELT` · `CDC` · `Data Modeling` · `Dimensional Modeling`  
+`Medallion Architecture` · `Data Quality` · `Data Governance`  
+`Pipeline Orchestration` · `Incremental Loading` · `Query Optimization`
+
+---
+
+## 🚀 Featured Engineering Projects
+
+A collection of enterprise-oriented data engineering projects demonstrating modern data platform concepts and implementation.
+
+### 01 — Enterprise Data Lakehouse
+Modern lakehouse architecture focused on scalable ingestion, medallion-based data organization, transformations, and governed analytical datasets.
+
+### 02 — Real-Time Data Streaming Platform
+A streaming data engineering project focused on event-driven ingestion, stream processing, and reliable data delivery.
+
+[View Repository →](https://github.com/dataexpert112/Real-Time-Data-Streaming-Platform)
+
+### 03 — Enterprise ETL/ELT Orchestration
+An automated data integration project focused on workflow orchestration, scheduling, dependencies, incremental processing, and pipeline reliability.
+
+### 04 — Enterprise Data Warehouse & Dimensional Modeling
+A data warehousing project focused on dimensional modeling, analytical structures, transformation logic, and reporting-ready datasets.
+
+### 05 — AWS Cloud Data Engineering & CI/CD Platform
+A cloud data engineering project focused on AWS-based data workflows, automation, deployment practices, and CI/CD concepts.
 
 ---
 
 ## 💼 Professional Experience
 
-| Position | Organization | Period |
+| Role | Organization | Period |
 |---|---|---|
-| Senior Data Engineer | Crible | January 2023 – Present |
-| Data Engineer | SpyCloud | June 2020 – December 2022 |
-| Junior Data Engineer / ETL Developer | ASPCA | August 2017 – May 2020 |
-
-### Senior Data Engineer - Crible
-
-- Lead enterprise-scale data engineering solutions and end-to-end data platform architecture.
-- Architect production ETL/ELT pipelines integrating databases, APIs, SaaS applications, event streams, and cloud storage.
-- Design batch, micro-batch, and event-driven workflows using incremental processing and CDC.
-- Guide cloud data warehouse and lakehouse development.
-- Improve platform performance, reliability, and cloud cost efficiency.
-- Strengthen data governance, security, metadata management, and production operations.
-
-### Data Engineer - SpyCloud
-
-- Designed and maintained production ETL/ELT pipelines.
-- Developed SQL- and Python-based data transformation workflows.
-- Implemented scheduled and incremental data ingestion patterns.
-- Integrated relational databases, APIs, flat files, and cloud storage.
-- Developed analytical data models and optimized warehouse workloads.
-
-### Junior Data Engineer / ETL Developer - ASPCA
-
-- Supported ETL development and maintenance across multiple source systems.
-- Created SQL queries, database scripts, and source-to-target mappings.
-- Performed data profiling, validation, and reconciliation.
-- Monitored scheduled jobs and supported pipeline troubleshooting.
-- Participated in testing and technical documentation.
+| **Senior Data Engineer** | Crible | Jan 2023 – Present |
+| **Data Engineer** | SpyCloud | Jun 2020 – Dec 2022 |
+| **Junior Data Engineer / ETL Developer** | ASPCA | Aug 2017 – May 2020 |
 
 ---
-
-
 
 ## 🏆 Certifications
 
@@ -140,27 +122,21 @@ My technical expertise includes:
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dataexpert112&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dataexpert112&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
-I'm interested in building scalable data platforms, modern cloud data architectures, and reliable enterprise data engineering solutions.
+I'm interested in data engineering, cloud data platforms, scalable architectures, and modern data infrastructure.
 
-- 📧 Email: [dataexpert112@gmail.com](mailto:dataexpert112@gmail.com)
-- 💻 GitHub: [github.com/dataexpert112](https://github.com/dataexpert112)
+<p align="center">
+  <a href="mailto:dataexpert112@gmail.com">
+    <img src="https://img.shields.io/badge/Email-dataexpert112%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/dataexpert112">
+    <img src="https://img.shields.io/badge/GitHub-dataexpert112-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 <div align="center">
 
-**Turning Complex Data into Reliable, Scalable, and Business-Ready Solutions.**
+**Engineering reliable data. Building scalable platforms. Delivering meaningful solutions.**
 
 </div>
