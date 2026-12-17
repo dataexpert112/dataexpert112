@@ -94,7 +94,7 @@ My technical expertise includes:
 | Data Engineer | SpyCloud | June 2020 – December 2022 |
 | Junior Data Engineer / ETL Developer | ASPCA | August 2017 – May 2020 |
 
-### Senior Data Engineer — Crible
+### Senior Data Engineer - Crible
 
 - Lead enterprise-scale data engineering solutions and end-to-end data platform architecture.
 - Architect production ETL/ELT pipelines integrating databases, APIs, SaaS applications, event streams, and cloud storage.
@@ -103,7 +103,7 @@ My technical expertise includes:
 - Improve platform performance, reliability, and cloud cost efficiency.
 - Strengthen data governance, security, metadata management, and production operations.
 
-### Data Engineer — SpyCloud
+### Data Engineer - SpyCloud
 
 - Designed and maintained production ETL/ELT pipelines.
 - Developed SQL- and Python-based data transformation workflows.
@@ -111,7 +111,7 @@ My technical expertise includes:
 - Integrated relational databases, APIs, flat files, and cloud storage.
 - Developed analytical data models and optimized warehouse workloads.
 
-### Junior Data Engineer / ETL Developer — ASPCA
+### Junior Data Engineer / ETL Developer - ASPCA
 
 - Supported ETL development and maintenance across multiple source systems.
 - Created SQL queries, database scripts, and source-to-target mappings.
@@ -121,39 +121,7 @@ My technical expertise includes:
 
 ---
 
-## 🚀 Featured Data Engineering Projects
 
-### 1. Enterprise Data Lakehouse
-
-Modern cloud data platform implementing scalable data ingestion, processing, storage, and analytics using a medallion-style architecture.
-
-**Focus Areas:** Lakehouse Architecture · ETL/ELT · Incremental Processing · Data Quality · Governance
-
-### 2. Real-Time Data Streaming Platform
-
-Data engineering project focused on event-driven ingestion, stream processing, and reliable data delivery.
-
-**Focus Areas:** Event Streaming · Data Integration · Stream Processing · Monitoring
-
-### 3. Enterprise ETL/ELT Orchestration
-
-Automated data integration and transformation workflows with structured processing, scheduling, validation, and error handling.
-
-**Focus Areas:** ETL/ELT · Workflow Orchestration · SQL · Python · Data Validation
-
-### 4. Enterprise Data Warehouse & Dimensional Modeling
-
-Analytical data warehouse solution focused on integrated datasets, dimensional modeling, and optimized analytical queries.
-
-**Focus Areas:** Data Warehousing · Dimensional Modeling · SQL · Data Transformation
-
-### 5. AWS Cloud Data Engineering & CI/CD Platform
-
-Cloud data engineering architecture focused on AWS-based ingestion, processing, infrastructure automation, and CI/CD workflows.
-
-**Focus Areas:** AWS · Cloud Data Engineering · Infrastructure as Code · GitHub Actions · CI/CD
-
----
 
 ## 🏆 Certifications
 
